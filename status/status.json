@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-31T13:01:04.620Z",
+  "generatedAt": "2026-12-31T14:02:02.990Z",
   "run": {
     "durationMin": 1,
     "nextNightUtc": "2026-12-31T21:37:00.000Z",
-    "lastTickUtc": "2026-12-31T13:01:04.620Z"
+    "lastTickUtc": "2026-12-31T14:02:02.990Z"
   },
   "ledger": {
     "trials": 56914,
@@ -36,7 +36,7 @@
     ],
     "corpus": {
       "newestBar": "2026-12-29T23:00:00.000Z",
-      "ageDays": 1.58,
+      "ageDays": 1.63,
       "laggingSymbols": 212,
       "level": "ok"
     }
@@ -44,9 +44,9 @@
   "failure": "⚠️ ПРОСТРАНСТВО ИСЧЕРПАНО: новых кандидатов нет (1h+4h). Инкубатор и надзор отработали.",
   "silence": {
     "level": "ok",
-    "hoursSince": 20.178641388888888,
+    "hoursSince": 21.194855,
     "lastNightIso": "2026-12-30T16:50:21.492Z",
-    "message": "Последняя ночь 20.2 ч назад — расписание живо."
+    "message": "Последняя ночь 21.2 ч назад — расписание живо."
   },
   "universes": [
     {
